@@ -1,0 +1,1 @@
+Paquet de déploiement vérifié localement avec Streamlit AppTest : KPI globaux 12 330 sessions / 1 908 achats, filtre New_Visitor 1 694 sessions, changement en anglais sans perte de sélection, état de sélection vide sans erreur. Résultats statistiques et CSV identiques au projet complet validé. Déploiement distant non encore effectué.

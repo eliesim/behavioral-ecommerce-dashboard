@@ -1,0 +1,9 @@
+Fichiers à déposer sur GitHub : le contenu de dashboard-streamlit, pas le ZIP ni le dossier parent.
+
+Dépôt conseillé : behavioral-ecommerce-dashboard
+Branche : main
+Fichier de lancement Streamlit : app.py
+Python : 3.12
+Aucun secret nécessaire.
+
+Après obtention de l’URL .streamlit.app, la communiquer pour préparer le bouton du portfolio sur OVHcloud.

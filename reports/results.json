@@ -1,0 +1,72 @@
+{
+  "kpi": {
+    "sessions": 12330,
+    "purchases": 1908,
+    "conversion": 0.15474452554744525,
+    "ci_low": 0.14846850895658126,
+    "ci_high": 0.16123560647040025
+  },
+  "visitor_difference": {
+    "comparison": "New minus Returning",
+    "difference": 0.10979123494955687,
+    "ci_low": 0.08867448794627442,
+    "ci_high": 0.1319085688198221,
+    "method": "Newcombe 95%, unadjusted exploratory comparison"
+  },
+  "model": {
+    "n_train": 9855,
+    "n_test": 2475,
+    "test_prevalence": 0.1482828282828283,
+    "average_precision": 0.26677631617517833,
+    "roc_auc": 0.7014106117088657,
+    "brier": 0.11892524911317563,
+    "precision": 1.0,
+    "recall": 0.010899182561307902,
+    "accuracy": 0.8533333333333334,
+    "threshold": 0.5,
+    "confusion_matrix": [
+      [
+        2108,
+        0
+      ],
+      [
+        363,
+        4
+      ]
+    ],
+    "baseline_average_precision": 0.1482828282828283,
+    "baseline_brier": 0.12636039022633686,
+    "baseline_accuracy": 0.8517171717171718,
+    "features": [
+      "Month",
+      "VisitorType",
+      "Weekend",
+      "OperatingSystems",
+      "Browser",
+      "Region",
+      "TrafficType",
+      "SpecialDay"
+    ],
+    "seed": 42,
+    "unseen_test_categories": {
+      "Browser": {
+        "levels": [
+          "9"
+        ],
+        "affected_rows": 1
+      }
+    },
+    "ap_bootstrap_ci95": [
+      0.23507118714903244,
+      0.3057316977061671
+    ],
+    "glm_converged": true
+  },
+  "sensitivity_drop_exact_duplicates": {
+    "sessions": 12205,
+    "purchases": 1908,
+    "conversion": 0.15632937320770177,
+    "ci_low": 0.1499946461312367,
+    "ci_high": 0.1628803692176537
+  }
+}
